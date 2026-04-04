@@ -1,7 +1,7 @@
 export default function Footer() {
     return (
-        <div className="bg-[#101727FF] text-white px-30 py-20 pb-10">
-            <div className="flex gap-15 pb-10">
+        <div className="bg-[#101727FF] text-white md:px-20 lg:px-30 md:py-20 p-15 pb-10">
+            <div className="flex flex-col md:flex-row gap-8 md:gap-10 lg:gap-15 pb-10">
                 <div>
                     <h2>DigiTools</h2>
                     <p>Premium digital tools for creators, professionals, and businesses. Work smarter with our suite of powerful tools.</p>
@@ -49,8 +49,8 @@ export default function Footer() {
                 </div>
             </div>
             <div>
-                <hr className="mb-5" />
-                <div className="flex justify-between">
+                <hr className="mb-5 text-gray-500" />
+                <div className="flex flex-col md:flex-row text-sm gap-5 items-center justify-between">
                     <p>© 2026 Digitools. All rights reserved.</p>
                     <ul className="flex gap-5">
                         <li>Privacy Policy</li>

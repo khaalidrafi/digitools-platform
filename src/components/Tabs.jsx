@@ -1,16 +1,17 @@
 export default function Tabs({setTab, cart}) {
     return (
         
-        <div className="tab-section px-20 py-10 text-center flex flex-col gap-2 items-center">
-            <div className="heading px-80 space-y-1">
-                <h1>Premium Digital Tools</h1>
-                <p className="font-light text-gray">Choose from our curated collection of premium digital products designed
-                to boost your productivity and creativity.</p>
+        <div className="tab-section p-10 sm:px-20 sm:py-10 pb-1 text-center flex flex-col gap-2 items-center">
+            <div className="space-y-1">
+                <h1 className="text-2xl sm:text-3xl">Premium Digital Tools</h1>
+                <p className="sm:px-20
+lg:px-50 font-light text-sm sm:text-md text-gray">Choose from our curated collection of premium digital products designed
+                to boost your productivity and creativity</p>
             </div>
             
-            <div className="tabs tabs-box">
-                <input type="radio" name="product-tabs" className="tab" onClick={() => setTab('products')} aria-label="Products" defaultChecked />
-                <input type="radio" name="product-tabs" className="tab" onClick={() => setTab('cart')} aria-label={ "Cart" + (cart.length ? ` (${cart.length})` : "") }/>
+            <div className="tabs tabs-sm sm:tabs-md tabs-box">
+                <input type="radio" name="product-tabs" className="tab rounded-full px-4 sm:py-2 font-bold" onClick={() => setTab('products')} aria-label="Products" defaultChecked />
+                <input type="radio" name="product-tabs" className="tab rounded-full px-4 sm:py-2 font-bold" onClick={() => setTab('cart')} aria-label={ "Cart" + (cart.length ? ` (${cart.length})` : "") }/>
             </div>
             
         </div>

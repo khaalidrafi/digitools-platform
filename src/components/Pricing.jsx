@@ -6,7 +6,7 @@ export default function Pricing() {
                     <h1>Simple, Transparent Pricing</h1>
                     <p>Choose the plan that fits your needs. Upgrade or downgrade anytime.</p>
                 </div>
-                <div className="flex justify-center gap-5 text-left">
+                <div id="price-cards" className="flex justify-center items-center gap-7 text-left">
                     <div className="price-card">
                         <div className="price-heading">
                             <h2>Starter</h2>
@@ -37,7 +37,7 @@ export default function Pricing() {
                                 <p>✅ Cloud sync</p>
                                 <p>✅ Advanced analytics</p>
                             </div>
-                            <button className="btn w-full">Start Pro Trial</button>
+                            <button className="btn w-full overflow-hidden mt-auto">Start Pro Trial</button>
                         </div>
                     </div>
                     

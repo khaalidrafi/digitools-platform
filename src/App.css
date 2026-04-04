@@ -18,17 +18,13 @@
     }
 }
 
-.btn, .tab {
+.btn {
     border-radius: 75px;
 }
 
 #rmv-btn:hover {
     color: white;
     border-radius: 5px;
-}
-
-.tab {
-    padding: 10px 15px;
 }
 
 .brand-color, input[name="product-tabs"]:checked, .step {
@@ -82,18 +78,35 @@
     border-radius: 10px;
     display: flex;
     flex-direction: column;
+    flex-grow: 2;
     gap: 20px;
     background-color: #F9FAFCFF;
     height: 400px;
-    width: 30%;
 }
 
 #pro-card {
-    padding: 25px;
+    padding: 25px 25px 22px;
     border-radius: 10px;
     display: block;
-    height: 390px;
-    width: 30%;
+    flex-grow: 2;
+    align-self: start;
+}
+
+@media (max-width: 950px) {
+    #price-cards {
+        flex-direction: column;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .price-card, #pro-card {
+        height: fit-content;
+        width: 100%;
+    }
+
+    #pro-card {
+        width: 100%;
+    }
 }
 
 .price {
@@ -108,7 +121,7 @@
 .social {
     border-radius: 25px;
     background-color: white;
-    padding: 5px;
-    width: 30px;
-    height: 30px;
+    padding: 4px;
+    width: 26px;
+    height: 26px;
 }

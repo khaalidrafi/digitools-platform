@@ -1,6 +1,6 @@
 export default function Navbar({ cart }) {
     return (
-        <div className="navbar bg-base-100 shadow-sm px-15">
+        <div className="navbar bg-base-100 shadow-sm lg:px-15">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -16,8 +16,8 @@ export default function Navbar({ cart }) {
                         <li><a>FAQ</a></li>
                     </ul>
                 </div>
-                <a className="btn btn-ghost text-xl">
-                    <img className="w-40 h-20" alt="" src="/digitoolslogo.svg"/>
+                <a className="px-1">
+                    <img className="w-[23vw] md:w-40 md:h-20" alt="" src="/digitoolslogo.svg"/>
                 </a>
             </div>
             <div className="navbar-center hidden lg:flex">
@@ -31,7 +31,7 @@ export default function Navbar({ cart }) {
 
                 </ul>
             </div>
-            <div className="navbar-end flex gap-2">
+            <div className="navbar-end flex md:gap-2">
                 
                 <button className="btn btn-ghost btn-circle">
                     <div className="indicator">
@@ -40,8 +40,8 @@ export default function Navbar({ cart }) {
                     </div>
                 </button>
                 <div className="flex items-baseline gap-3">
-                    <a>Login</a>
-                    <a className="btn brand-color">Get Started</a>
+                    <a className="text-sm md:text-md">Login</a>
+                    <a className="btn btn-sm md:btn-md brand-color">Get Started</a>
                 </div>
             </div>
         </div>

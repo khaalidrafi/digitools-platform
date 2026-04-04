@@ -4,12 +4,12 @@ import RocketIcon from "../assets/rocket.png";
 
 export default function Steps() {
     return (
-        <div className="bg-[#f9fafcFF] p-20 text-center">
+        <div className="bg-[#f9fafcFF] p-10 md:p-20 text-center">
             <div id="steps-heading" className="mb-10">
                 <h1>Get Started in 3 Steps</h1>
                 <p>Start using premium digital tools in minutes, not hours.</p>
             </div>
-            <div id="step-cards" className="flex gap-5">
+            <div id="step-cards" className="flex flex-col md:flex-row gap-5">
                 <div className="step-card">
                     <div className="step">01</div>
                     <div className="step-title">
