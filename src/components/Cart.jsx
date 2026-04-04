@@ -1,0 +1,45 @@
+export default function Cart({ cart, setCart }) {
+
+    const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
+
+    function handleCheckout() {
+        setCart([])
+    }
+
+    function removeProduct(product) {
+        const newCart = cart.filter((i) => i !== product);
+        setCart(newCart);
+    }
+    
+    return (
+        <div className="p-15 space-y-4">
+
+            <h1>Your Cart</h1>
+            
+            {cart.length ?
+             <>
+                 {cart.map((product) => (
+                     <div className="flex justify-between p-3 border-gray-400 border-1 rounded-md">
+                         <div className="flex gap-5">
+                             <div>
+                                 <img className="w-15 h-15" alt="" src={product.icon}/>
+                             </div>
+                             <div className="flex flex-col">
+                                 <h3>{product.name}</h3>
+                                 <p>${product.price}</p>
+                             </div>
+                         </div>
+                         <button id="rmv-btn" onClick={() => removeProduct(product)} className="btn btn-error btn-soft">Remove</button>
+                     </div>
+                 ))}
+
+                 <p className="flex justify-between"><span className="text-gray-600">Total</span><span className="font-bold text-lg">${totalPrice.toFixed(2)}</span></p>
+
+                 <button onClick={handleCheckout} className="btn w-full brand-color">Proceed to Checkout</button>
+             </>
+             :
+             <p className="text-2xl text-center text-gray-500">No product added</p>
+            }
+        </div>
+    );
+};
