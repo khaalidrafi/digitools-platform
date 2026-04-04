@@ -31,7 +31,7 @@ export default function Navbar({ cart }) {
 
                 </ul>
             </div>
-            <div className="navbar-end flex md:gap-2">
+            <div className="navbar-end w-[45vw] flex gap-1">
                 
                 <button className="btn btn-ghost btn-circle">
                     <div className="indicator">
