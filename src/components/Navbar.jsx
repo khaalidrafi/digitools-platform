@@ -1,5 +1,3 @@
-import CartIcon from "../assets/products/shopping-cart.png";
-
 export default function Navbar({ cart }) {
     return (
         <div className="navbar bg-base-100 shadow-sm px-15">
@@ -37,7 +35,7 @@ export default function Navbar({ cart }) {
                 
                 <button className="btn btn-ghost btn-circle">
                     <div className="indicator">
-                        <img alt="" src={CartIcon}/>
+                        <img alt="" src="/shopping-cart.png" />
                         <span className="badge badge-xs badge-primary indicator-item">{cart.length}</span>
                     </div>
                 </button>
