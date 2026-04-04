@@ -6,17 +6,8 @@
     "price": 29.99,
     "period": "monthly",
     "tag": "Popular",
-    "tagType": "popular",
-    "features": [
-      "50+ content templates",
-      "SEO optimization",
-      "Multi-language support",
-      "Plagiarism checker",
-      "Unlimited generations",
-      "Team collaboration"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/2
-991/2991148.png"
+    "features": ["50+ content templates", "SEO optimization", "Multi-language support", "Plagiarism checker", "Unlimited generations", "Team collaboration"],
+    "icon": "/products/writing.png"
   },
   {
     "id": 2,
@@ -25,16 +16,8 @@
     "price": 19.99,
     "period": "one-time",
     "tag": "Best Seller",
-    "tagType": "best-seller",
-    "features": [
-      "100+ professional templates",
-      "ATS optimization",
-      "Export to PDF/Word",
-      "AI content suggestions",
-      "Cover letter builder",
-      "Lifetime updates"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/942/942748.png"
+    "features": ["100+ professional templates", "ATS optimization", "Export to PDF/Word", "AI content suggestions", "Cover letter builder", "Lifetime updates"],
+    "icon": "/products/resume.svg"
   },
   {
     "id": 3,
@@ -43,16 +26,8 @@
     "price": 149.99,
     "period": "one-time",
     "tag": "New",
-    "tagType": "new",
-    "features": [
-      "10,000+ icons",
-      "500+ illustrations",
-      "1,000+ backgrounds",
-      "Vector & PNG formats",
-      "Commercial license",
-      "Monthly additions"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/3230/3230983.png"
+    "features": ["10,000+ icons", "500+ illustrations", "1,000+ backgrounds", "Vector & PNG formats", "Commercial license", "Monthly additions"],
+    "icon": "/products/design-tool.png"
   },
   {
     "id": 4,
@@ -61,16 +36,8 @@
     "price": 49.99,
     "period": "monthly",
     "tag": "Popular",
-    "tagType": "popular",
-    "features": [
-      "All major platforms",
-      "AI post optimizer",
-      "Analytics dashboard",
-      "Hashtag generator",
-      "Content calendar",
-      "Team collaboration"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/3281/3281307.png"
+    "features": ["All major platforms", "AI post optimizer", "Analytics dashboard", "Hashtag generator", "Content calendar", "Team collaboration"],
+    "icon": "/products/social-media.png"
   },
   {
     "id": 5,
@@ -79,16 +46,8 @@
     "price": 79.99,
     "period": "one-time",
     "tag": "Best Seller",
-    "tagType": "best-seller",
-    "features": [
-      "50+ premium templates",
-      "React & Vue versions",
-      "Mobile responsive",
-      "Dark mode included",
-      "Free updates",
-      "Documentation included"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/1005/1005141.png"
+    "features": ["50+ premium templates", "React & Vue versions", "Mobile responsive", "Dark mode included", "Free updates", "Documentation included"],
+    "icon": "/products/portfolio.png"
   },
   {
     "id": 6,
@@ -97,16 +56,8 @@
     "price": 199.99,
     "period": "yearly",
     "tag": "New",
-    "tagType": "new",
-    "features": [
-      "Unlimited generations",
-      "10+ AI models",
-      "High-resolution output",
-      "Style presets",
-      "Batch processing",
-      "Commercial rights"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png"
+    "features": ["Unlimited generations", "10+ AI models", "High-resolution output", "Style presets", "Batch processing", "Commercial rights"],
+    "icon": "/products/image-generator.svg"
   },
   {
     "id": 7,
@@ -115,16 +66,8 @@
     "price": 39.99,
     "period": "yearly",
     "tag": "Popular",
-    "tagType": "popular",
-    "features": [
-      "Task management",
-      "Time tracking",
-      "Note-taking system",
-      "Calendar integration",
-      "Team workspaces",
-      "Mobile & desktop apps"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    "features": ["Task management", "Time tracking", "Note-taking system", "Calendar integration", "Team workspaces", "Mobile & desktop apps"],
+    "icon": "/products/operation.png"
   },
   {
     "id": 8,
@@ -133,16 +76,8 @@
     "price": 24.99,
     "period": "monthly",
     "tag": "New",
-    "tagType": "new",
-    "features": [
-      "200+ email templates",
-      "Drag-and-drop editor",
-      "Mobile responsive",
-      "A/B testing",
-      "Analytics integration",
-      "Export to all platforms"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/561/561127.png"
+    "features": ["200+ email templates", "Drag-and-drop editor", "Mobile responsive", "A/B testing", "Analytics integration", "Export to all platforms"],
+    "icon": "/products/email.svg"
   },
   {
     "id": 9,
@@ -151,16 +86,8 @@
     "price": 59.99,
     "period": "monthly",
     "tag": "Best Seller",
-    "tagType": "best-seller",
-    "features": [
-      "AI auto-editing",
-      "Background removal",
-      "Auto-captions",
-      "Stock library access",
-      "4K export",
-      "Cloud storage"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/1179/1179069.png"
+    "features": ["AI auto-editing", "Background removal", "Auto-captions", "Stock library access", "4K export", "Cloud storage"],
+    "icon": "/products/video.svg"
   },
   {
     "id": 10,
@@ -168,17 +95,8 @@
     "description": "Complete SEO analysis and optimization suite. Keyword research, backlink tracking, competitor analysis, and rank monitoring all in one place.",
     "price": 299.99,
     "period": "yearly",
-    "tag":
- "Popular",
-    "tagType": "popular",
-    "features": [
-      "Keyword research",
-      "Rank tracking",
-      "Site audits",
-      "Backlink analysis",
-      "Competitor insights",
-      "White-label reports"
-    ],
-    "icon": "https://cdn-icons-png.flaticon.com/512/2721/2721688.png"
+    "tag": "Popular",
+    "features": ["Keyword research", "Rank tracking", "Site audits", "Backlink analysis", "Competitor insights", "White-label reports"],
+    "icon": "/products/seo.svg"
   }
 ]
