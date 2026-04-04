@@ -31,7 +31,7 @@ export default function App() {
             <Tabs setTab={setTab} cart={cart} />
 
             {tab === 'products' ?
-             <div className="grid sm:grid-cols-3 gap-3 p-10 sm:p-20 pt-5">
+             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 p-10 sm:p-20 pt-5">
                     {productsData.map((productObject) =>
                         <Product productObject={productObject} cart={cart} setCart={setCart} />
                     )}
