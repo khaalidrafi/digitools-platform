@@ -36,7 +36,7 @@ export default function Navbar({ cart }) {
                 <button className="btn btn-ghost btn-circle">
                     <div className="indicator">
                         <img alt="" src="/shopping-cart.png" />
-                        <span className="badge badge-xs badge-primary indicator-item">{cart.length}</span>
+                        {cart.length ? <span className="badge badge-xs badge-primary indicator-item">{cart.length}</span> : null}
                     </div>
                 </button>
                 <div className="flex items-baseline gap-3">
