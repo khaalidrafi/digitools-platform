@@ -9,7 +9,7 @@ lg:px-50 font-light text-sm sm:text-md text-gray">Choose from our curated collec
                 to boost your productivity and creativity</p>
             </div>
             
-            <div className="tabs tabs-sm sm:tabs-md tabs-box">
+            <div className="tabs tabs-sm sm:tabs-md tabs-box rounded-full">
                 <input type="radio" name="product-tabs" className="tab rounded-full px-4 sm:py-2 font-bold" onClick={() => setTab('products')} aria-label="Products" defaultChecked />
                 <input type="radio" name="product-tabs" className="tab rounded-full px-4 sm:py-2 font-bold" onClick={() => setTab('cart')} aria-label={ "Cart" + (cart.length ? ` (${cart.length})` : "") }/>
             </div>
