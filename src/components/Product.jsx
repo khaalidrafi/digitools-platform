@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ToastContainer, Bounce, toast } from 'react-toastify';
+import { Bounce, toast } from 'react-toastify';
 
 export default function Product({ productObject, cart, setCart }) {
 
@@ -8,11 +8,11 @@ export default function Product({ productObject, cart, setCart }) {
     function handleCart() {
         setCart([...cart, productObject]);
         setAddedCart(true);
-        toast.success('Added to Cart!', {
+        toast.success('Product added to cart!', {
             position: "top-right",
             autoClose: 3000,
             hideProgressBar: false,
-            closeOnClick: false,
+            closeOnClick: true,
             pauseOnHover: true,
             draggable: true,
             progress: undefined,
@@ -38,24 +38,12 @@ export default function Product({ productObject, cart, setCart }) {
             <p><span className="font-bold text-lg sm:text-xl">${productObject.price}</span>/{productObject.period === "monthly" ? "Mo" : "One-Time"}</p>
             <div className="features text-sm sm:text-md">
                 {productObject.features.map((f) => (
-                    <p>✅ {f}</p>
+                    <p className="flex gap-2"><span>✅</span><span>{f}</span></p>
                 ))}
 
             </div>
             <button onClick={handleCart} className="btn btn-sm sm:btn-md brand-color w-full">{addedCart ? "Added to Cart" : "Buy Now"}</button>
-            <ToastContainer
-                position="top-right"
-                autoClose={3000}
-                hideProgressBar={false}
-                newestOnTop={false}
-                closeOnClick={false}
-                rtl={false}
-                pauseOnFocusLoss
-                draggable
-                pauseOnHover
-                theme="light"
-                transition={Bounce}
-            />
+            
         </div>
     );
 };

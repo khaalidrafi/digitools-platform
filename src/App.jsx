@@ -10,6 +10,7 @@ import Footer from "./components/Footer.jsx";
 import { useState } from 'react';
 
 import productsData from "./assets/products.json";
+import { ToastContainer, Bounce } from 'react-toastify';
 
 import './App.css';
 
@@ -40,6 +41,20 @@ export default function App() {
              <Cart cart={cart} setCart={setCart} />
             }
 
+            <ToastContainer
+                position="top-right"
+                autoClose={3000}
+                hideProgressBar={false}
+                newestOnTop={false}
+                closeOnClick={true}
+                rtl={false}
+                pauseOnFocusLoss
+                draggable
+                pauseOnHover
+                theme="light"
+                transition={Bounce}
+            />
+            
             <Steps />
 
             <Pricing />
