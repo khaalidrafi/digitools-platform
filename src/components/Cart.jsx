@@ -1,14 +1,38 @@
+import { Bounce, toast } from 'react-toastify';
+
 export default function Cart({ cart, setCart }) {
 
     const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
 
     function handleCheckout() {
-        setCart([])
+        setCart([]);
+        toast.success('Checked out!', {
+            position: "top-right",
+            autoClose: 3000,
+            hideProgressBar: false,
+            closeOnClick: true,
+            pauseOnHover: true,
+            draggable: true,
+            progress: undefined,
+            theme: "light",
+            transition: Bounce,
+        });
     }
 
     function removeProduct(product) {
         const newCart = cart.filter((i) => i !== product);
         setCart(newCart);
+        toast.success('Product removed from cart!', {
+            position: "top-right",
+            autoClose: 3000,
+            hideProgressBar: false,
+            closeOnClick: true,
+            pauseOnHover: true,
+            draggable: true,
+            progress: undefined,
+            theme: "light",
+            transition: Bounce,
+        });
     }
     
     return (
