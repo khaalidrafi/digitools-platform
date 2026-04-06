@@ -44,16 +44,16 @@ export default function Cart({ cart, setCart }) {
              <>
                  {cart.map((product) => (
                      <div className="flex justify-between p-3 border-gray-400 border-1 rounded-md">
-                         <div className="flex gap-5">
-                             <div>
-                                 <img className="w-15 h-15" alt="" src={product.icon}/>
+                         <div className="flex items-center gap-5">
+                             <div className="p-1 sm:p-3">
+                                 <img className="sm:w-11 sm:h-11 w-9 h-7" alt="" src={product.icon}/>
                              </div>
                              <div className="flex flex-col">
-                                 <h3>{product.name}</h3>
-                                 <p>${product.price}</p>
+                                 <h3 className="text-base sm:text-lg">{product.name}</h3>
+                                 <p className="text-sm sm:text-base">${product.price}</p>
                              </div>
                          </div>
-                         <button id="rmv-btn" onClick={() => removeProduct(product)} className="btn btn-error btn-soft">Remove</button>
+                         <button id="rmv-btn" onClick={() => removeProduct(product)} className="btn btn-error btn-soft btn-sm sm:btn-md m-2"><span className="hidden sm:block">Remove</span><span className="sm:hidden">X</span></button>
                      </div>
                  ))}
 
