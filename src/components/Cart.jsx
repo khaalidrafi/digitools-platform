@@ -53,13 +53,14 @@ export default function Cart({ cart, setCart }) {
                                  <p className="text-sm sm:text-base">${product.price}</p>
                              </div>
                          </div>
-                         <button id="rmv-btn" onClick={() => removeProduct(product)} className="btn btn-error btn-soft btn-xs sm:btn-md m-2"><span className="hidden sm:block">Remove</span><span className="sm:hidden text-xs">X</span></button>
+                         <button onClick={() => removeProduct(product)} className="rmv-btn btn btn-error btn-soft btn-md hidden sm:inline-flex">Remove</button>
+                         <button onClick={() => removeProduct(product)} className="rmv-btn btn btn-error btn-soft btn-xs m-3 text-xs sm:hidden">X</button>
                      </div>
                  ))}
 
                  <p className="flex justify-between"><span className="text-gray-600">Total</span><span className="font-bold text-lg">${totalPrice.toFixed(2)}</span></p>
 
-                 <button onClick={handleCheckout} className="btn w-full brand-color">Proceed to Checkout</button>
+                 <button onClick={handleCheckout} className="btn btn-block brand-color">Proceed to Checkout</button>
              </>
              :
              <p className="text-2xl text-center text-gray-500 px-10 pt-10 pb-5">Cart is empty</p>
