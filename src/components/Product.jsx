@@ -34,9 +34,9 @@ export default function Product({ productObject, cart, setCart }) {
                 <img className="h-5 w-5 sm:h-10 sm:w-10" src={productObject.icon}/>
             </div>
             <h3>{productObject.name}</h3>
-            <p className="font-light text-sm sm:text-md">{productObject.description}</p>
+            <p className="font-light text-sm sm:text-base">{productObject.description}</p>
             <p><span className="font-bold text-lg sm:text-xl">${productObject.price}</span>/{productObject.period === "monthly" ? "Mo" : "One-Time"}</p>
-            <div className="features text-sm sm:text-md">
+            <div className="features text-sm sm:text-base">
                 {productObject.features.map((f) => (
                     <p className="flex gap-2"><span>✅</span><span>{f}</span></p>
                 ))}

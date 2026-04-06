@@ -40,7 +40,7 @@ export default function Navbar({ cart }) {
                     </div>
                 </button>
                 <div className="flex items-baseline gap-3">
-                    <a className="text-sm md:text-md">Login</a>
+                    <a className="text-sm md:text-base">Login</a>
                     <a className="btn btn-sm md:btn-md brand-color">Get Started</a>
                 </div>
             </div>

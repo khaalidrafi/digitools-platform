@@ -5,7 +5,7 @@ export default function Tabs({setTab, cart}) {
             <div className="space-y-1">
                 <h1 className="text-2xl sm:text-3xl">Premium Digital Tools</h1>
                 <p className="sm:px-20
-lg:px-50 font-light text-sm sm:text-md text-gray">Choose from our curated collection of premium digital products designed
+lg:px-50 font-light text-sm sm:text-base text-gray">Choose from our curated collection of premium digital products designed
                 to boost your productivity and creativity</p>
             </div>
             
