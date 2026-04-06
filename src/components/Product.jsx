@@ -30,8 +30,8 @@ export default function Product({ productObject, cart, setCart }) {
     return (
         <div className="product flex flex-col justify-between gap-3 border-gray-500 border-1 rounded-lg p-5">
             <div className={ "self-end badge badge-soft badge-sm sm:badge-md rounded-full " + badges[productObject.tag]}>{productObject.tag}</div>
-            <div className="rounded-full border-gray-200 border-2 w-fit p-2">
-                <img className="h-5 w-5 sm:h-10 sm:w-10" src={productObject.icon}/>
+            <div className="rounded-full border-gray-200 border-2 w-fit p-4">
+                <img className="h-8 w-8 sm:h-10 sm:w-10" src={productObject.icon}/>
             </div>
             <h3>{productObject.name}</h3>
             <p className="font-light text-sm sm:text-base">{productObject.description}</p>
