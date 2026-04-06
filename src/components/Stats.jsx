@@ -20,7 +20,7 @@ export default function Stats() {
             {statsData.map((stat) => (
                 <div className="stat-item flex flex-col px-3 sm:px-10 md:px-15 lg:px-27 gap-1 w-fit items-center">
                     <h2 className="text-2xl md:text-5xl px-5 font-bold">{stat.number}</h2>
-                    <p className="text-sm md:text-lg font-light">{stat.name}</p>
+                    <p className="text-sm md:text-lg">{stat.name}</p>
                 </div>
             ))}
         </div>

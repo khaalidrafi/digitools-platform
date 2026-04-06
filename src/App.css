@@ -33,7 +33,7 @@
 }
 
 .stat-item + .stat-item {
-    border-left: 1px solid gray;
+    border-left: 2px solid var(--color-gray-400);
 }
 
 #step-cards .step-card {
