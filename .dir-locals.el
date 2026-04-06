@@ -1,4 +1,6 @@
 ((nil . ((eval .
-               (project-make-command "server" "npm run dev"))))
+               (project-make-commands
+                "server" "npm run dev"
+                "deploy" "npm run deploy"))))
  (js-mode . ((eval .
                    (vi-matchit-mode)))))
