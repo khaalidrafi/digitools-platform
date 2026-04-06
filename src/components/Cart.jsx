@@ -62,7 +62,7 @@ export default function Cart({ cart, setCart }) {
                  <button onClick={handleCheckout} className="btn w-full brand-color">Proceed to Checkout</button>
              </>
              :
-             <p className="text-2xl text-center text-gray-500">No product added</p>
+             <p className="text-2xl text-center text-gray-500 px-10 pt-10 pb-5">Cart is empty</p>
             }
         </div>
     );
