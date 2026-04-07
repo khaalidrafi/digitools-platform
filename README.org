@@ -2,6 +2,8 @@
 
 This is an ecommerce website for DigiTools Platform, a company that sells digital tools such as design assets and templates, productivity software, AI tools etc. It has basic features such as adding/removing functionalities in cart, tab switching between Products and Cart views, showing cart count, toast notifications on product actions etc. The website is responsively designed and works on smaller devices besides larger ones.
 
+*Live Link:* https://digitools.khalidrafi.tech
+
 ** Used Technologies
 
 - React
