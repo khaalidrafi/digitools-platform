@@ -20,3 +20,9 @@ This is an ecommerce website for DigiTools Platform, a company that sells digita
 2. Clicking "Buy Now" button on a product card adds it to Cart view. Cart view shows added products with total count in the Cart tab button as well as Navbar. In Cart view, "Proceed to Checkout" button deletes all products from the cart.
 
 3. Clicking on "Buy Now" in Products tab, "Remove" on Cart item and "Proceed to Checkout" in Cart tab shows toast notifications. 
+
+** Running on local machine
+
+1. Clone this repository and run ~npm install~.
+
+2. Then, to start Vite server, execute ~npm run dev~. Your browser will automatically open with the server URL.
